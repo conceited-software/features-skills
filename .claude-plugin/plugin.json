@@ -1,0 +1,10 @@
+{
+  "name": "features",
+  "description": "Hand tasks to Features for Mac, which runs a lead coding agent per feature across your repositories. The Send to Features skill opens its New feature window with your prompt; you press Send.",
+  "version": "1.0.0",
+  "author": { "name": "Conceited Software" },
+  "homepage": "https://getfeatures.app/?c=skill-claude-plugins",
+  "repository": "https://github.com/conceited-software/features-skills",
+  "license": "MIT",
+  "keywords": ["features", "handoff", "worktree", "multi-repo", "macos"]
+}

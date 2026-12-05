@@ -1,0 +1,12 @@
+{
+  "name": "features",
+  "owner": { "name": "Conceited Software" },
+  "description": "Skills for handing work to Features for Mac.",
+  "plugins": [
+    {
+      "name": "features",
+      "source": "./",
+      "description": "Send to Features: open Features' New feature window with a prompt from your coding agent session. Nothing is sent until you press Send."
+    }
+  ]
+}
